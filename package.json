@@ -58,7 +58,7 @@
     "@juggle/resize-observer": "3.4.0",
     "@rollup/plugin-node-resolve": "16.0.1",
     "@rollup/plugin-replace": "6.0.2",
-    "@rollup/plugin-terser": "0.4.4",
+    "@rollup/plugin-terser": "1.0.0",
     "@size-limit/file": "11.2.0",
     "@size-limit/webpack": "11.2.0",
     "@types/chai": "5.2.1",
